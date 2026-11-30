@@ -1,11 +1,11 @@
 {
-  "name": "@ankhorage/supabase-db",
+  "name": "@ankhorage/db-supabase",
   "type": "module",
   "version": "1.0.20",
   "description": "Supabase database adapter for Ankhorage contracts with CRUD, schema management, and optional realtime support.",
-  "homepage": "https://github.com/ankhorage/supabase-db#readme",
+  "homepage": "https://github.com/ankhorage/db-supabase#readme",
   "bugs": {
-    "url": "https://github.com/ankhorage/supabase-db/issues"
+    "url": "https://github.com/ankhorage/db-supabase/issues"
   },
   "license": "MIT",
   "main": "./dist/index.js",
@@ -13,7 +13,7 @@
   "types": "./dist/index.d.ts",
   "repository": {
     "type": "git",
-    "url": "git+https://github.com/ankhorage/supabase-db.git"
+    "url": "git+https://github.com/ankhorage/db-supabase.git"
   },
   "keywords": [
     "adapter",

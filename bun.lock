@@ -3,7 +3,7 @@
   "configVersion": 1,
   "workspaces": {
     "": {
-      "name": "@ankhorage/supabase-db",
+      "name": "@ankhorage/db-supabase",
       "dependencies": {
         "@ankhorage/contracts": "^26.20.1",
       },
