@@ -1,5 +1,5 @@
 ---
-'@ankhorage/supabase-db': patch
+'@ankhorage/db-supabase': patch
 ---
 
 Update Ankhorage dependencies: `@ankhorage/contracts`.

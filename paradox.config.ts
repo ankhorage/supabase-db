@@ -4,7 +4,7 @@ export default defineParadoxConfig({
   mode: 'write',
 
   docs: {
-    title: '@ankhorage/supabase-db',
+    title: '@ankhorage/db-supabase',
     description:
       'Provider-neutral Supabase database adapter exposing typed CRUD, schema management, and realtime subscriptions.',
   },
