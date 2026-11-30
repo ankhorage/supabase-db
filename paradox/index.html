@@ -3,7 +3,7 @@
   <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
-    <title>@ankhorage/supabase-db • Paradox</title>
+    <title>@ankhorage/db-supabase • Paradox</title>
     <style>
       :root {
         color-scheme: light;
@@ -115,8 +115,9 @@
     <div class="layout">
       <aside class="sidebar">
         <p class="muted">Generated with Paradox</p>
-        <h1>@ankhorage/supabase-db</h1>
-        <p>Provider-neutral Supabase database adapter exposing typed CRUD, schema management, and realtime subscriptions.</p>
+        <h1>@ankhorage/db-supabase</h1>
+        <p>Adapts Supabase Postgres to portable Ankhorage database contracts with CRUD, administration, query, and optional realtime behavior.</p>
+        <p>Provide a Supabase-backed database boundary without coupling consumers to provider-specific query and realtime details.</p>
         <input id="search" class="search" type="search" placeholder="Search current view" />
         <nav aria-label="Documentation sections">
           <ul class="nav-list">
@@ -176,7 +177,24 @@
         <li><code>src/index.ts</code></li>
       </ul>
     </section>
+
     
+    <section class="panel">
+    <h2>Policy findings</h2>
+    <article class="item" data-search="documentation.public-function.description warning Exported function createSupabaseDbAdapter has no documentation description. src/adapter.ts">
+          <h3>documentation.public-function.description</h3>
+          <p><strong>warning</strong> — Exported function createSupabaseDbAdapter has no documentation description.</p>
+          <p class="muted"><code>src/adapter.ts:34</code></p>
+        </article><article class="item" data-search="documentation.public-function.description warning Exported function createSupabaseDbAdminAdapter has no documentation description. src/admin.ts">
+          <h3>documentation.public-function.description</h3>
+          <p><strong>warning</strong> — Exported function createSupabaseDbAdminAdapter has no documentation description.</p>
+          <p class="muted"><code>src/admin.ts:20</code></p>
+        </article><article class="item" data-search="documentation.public-function.description warning Exported function normalizeRealtimeEvent has no documentation description. src/realtime.ts">
+          <h3>documentation.public-function.description</h3>
+          <p><strong>warning</strong> — Exported function normalizeRealtimeEvent has no documentation description.</p>
+          <p class="muted"><code>src/realtime.ts:37</code></p>
+        </article>
+  </section>
     <section class="panel">
       <h2>Modules</h2>
       <article class="item" data-search="src/adapter.ts src/errors.ts src/query.ts src/realtime.ts src/types.ts src/validation.ts createSupabaseDbAdapter">
@@ -226,9 +244,11 @@
       
             <section>
               <h3>node_modules/@ankhorage/contracts/dist/db.d.ts</h3>
-              <article class="item" id="symbol-dbadminadapter" data-search="DbAdminAdapter type node_modules/@ankhorage/contracts/dist/db.d.ts  DbAdminResult DbCollectionDefinition DbCollectionReference">
+              <article class="item" id="symbol-dbadminadapter" data-search="DbAdminAdapter  type node_modules/@ankhorage/contracts/dist/db.d.ts  DbAdminResult DbCollectionDefinition DbCollectionReference">
     <h4>DbAdminAdapter</h4>
+    
     <p class="muted">type • <code>node_modules/@ankhorage/contracts/dist/db.d.ts:125:1</code></p>
+    
     
     <p><strong>Export paths:</strong> <code>src/index.ts</code></p>
     <div><strong>Related symbols:</strong> <ul class="chips"><li class="chip">DbAdminResult</li><li class="chip">DbCollectionDefinition</li><li class="chip">DbCollectionReference</li></ul></div>
@@ -269,17 +289,21 @@
           </tr>
     </tbody>
   </table>
-  </article><article class="item" id="symbol-dbadminresult" data-search="DbAdminResult unknown node_modules/@ankhorage/contracts/dist/db.d.ts ">
+  </article><article class="item" id="symbol-dbadminresult" data-search="DbAdminResult  unknown node_modules/@ankhorage/contracts/dist/db.d.ts ">
     <h4>DbAdminResult</h4>
+    
     <p class="muted">unknown • <code>node_modules/@ankhorage/contracts/dist/db.d.ts:113:1</code></p>
+    
     
     <p><strong>Export paths:</strong> <code>src/index.ts</code></p>
     <div><strong>Related symbols:</strong> <span class="empty">None</span></div>
     
     
-  </article><article class="item" id="symbol-dbchangeevent" data-search="DbChangeEvent type node_modules/@ankhorage/contracts/dist/db.d.ts  DbChangeKind">
+  </article><article class="item" id="symbol-dbchangeevent" data-search="DbChangeEvent  type node_modules/@ankhorage/contracts/dist/db.d.ts  DbChangeKind">
     <h4>DbChangeEvent</h4>
+    
     <p class="muted">type • <code>node_modules/@ankhorage/contracts/dist/db.d.ts:72:1</code></p>
+    
     
     <p><strong>Export paths:</strong> <code>src/index.ts</code></p>
     <div><strong>Related symbols:</strong> <ul class="chips"><li class="chip">DbChangeKind</li></ul></div>
@@ -326,25 +350,31 @@
           </tr>
     </tbody>
   </table>
-  </article><article class="item" id="symbol-dbchangekind" data-search="DbChangeKind unknown node_modules/@ankhorage/contracts/dist/db.d.ts ">
+  </article><article class="item" id="symbol-dbchangekind" data-search="DbChangeKind  unknown node_modules/@ankhorage/contracts/dist/db.d.ts ">
     <h4>DbChangeKind</h4>
+    
     <p class="muted">unknown • <code>node_modules/@ankhorage/contracts/dist/db.d.ts:71:1</code></p>
     
+    
     <p><strong>Export paths:</strong> <code>src/index.ts</code></p>
     <div><strong>Related symbols:</strong> <span class="empty">None</span></div>
     
     
-  </article><article class="item" id="symbol-dbchangelistener" data-search="DbChangeListener unknown node_modules/@ankhorage/contracts/dist/db.d.ts ">
+  </article><article class="item" id="symbol-dbchangelistener" data-search="DbChangeListener  unknown node_modules/@ankhorage/contracts/dist/db.d.ts ">
     <h4>DbChangeListener</h4>
+    
     <p class="muted">unknown • <code>node_modules/@ankhorage/contracts/dist/db.d.ts:80:1</code></p>
     
+    
     <p><strong>Export paths:</strong> <code>src/index.ts</code></p>
     <div><strong>Related symbols:</strong> <span class="empty">None</span></div>
     
     
-  </article><article class="item" id="symbol-dbcollectiondefinition" data-search="DbCollectionDefinition type node_modules/@ankhorage/contracts/dist/db.d.ts  DbFieldDefinition">
+  </article><article class="item" id="symbol-dbcollectiondefinition" data-search="DbCollectionDefinition  type node_modules/@ankhorage/contracts/dist/db.d.ts  DbFieldDefinition">
     <h4>DbCollectionDefinition</h4>
+    
     <p class="muted">type • <code>node_modules/@ankhorage/contracts/dist/db.d.ts:103:1</code></p>
+    
     
     <p><strong>Export paths:</strong> <code>src/index.ts</code></p>
     <div><strong>Related symbols:</strong> <ul class="chips"><li class="chip">DbFieldDefinition</li></ul></div>
@@ -379,9 +409,11 @@
           </tr>
     </tbody>
   </table>
-  </article><article class="item" id="symbol-dbcollectionreference" data-search="DbCollectionReference type node_modules/@ankhorage/contracts/dist/db.d.ts ">
+  </article><article class="item" id="symbol-dbcollectionreference" data-search="DbCollectionReference  type node_modules/@ankhorage/contracts/dist/db.d.ts ">
     <h4>DbCollectionReference</h4>
+    
     <p class="muted">type • <code>node_modules/@ankhorage/contracts/dist/db.d.ts:109:1</code></p>
+    
     
     <p><strong>Export paths:</strong> <code>src/index.ts</code></p>
     <div><strong>Related symbols:</strong> <span class="empty">None</span></div>
@@ -404,17 +436,21 @@
           </tr>
     </tbody>
   </table>
-  </article><article class="item" id="symbol-dbcollectionsubscriptioninput" data-search="DbCollectionSubscriptionInput unknown node_modules/@ankhorage/contracts/dist/db.d.ts ">
+  </article><article class="item" id="symbol-dbcollectionsubscriptioninput" data-search="DbCollectionSubscriptionInput  unknown node_modules/@ankhorage/contracts/dist/db.d.ts ">
     <h4>DbCollectionSubscriptionInput</h4>
+    
     <p class="muted">unknown • <code>node_modules/@ankhorage/contracts/dist/db.d.ts:84:1</code></p>
+    
     
     <p><strong>Export paths:</strong> <code>src/index.ts</code></p>
     <div><strong>Related symbols:</strong> <span class="empty">None</span></div>
     
     
-  </article><article class="item" id="symbol-dbfielddefinition" data-search="DbFieldDefinition type node_modules/@ankhorage/contracts/dist/db.d.ts  DbFieldType">
+  </article><article class="item" id="symbol-dbfielddefinition" data-search="DbFieldDefinition  type node_modules/@ankhorage/contracts/dist/db.d.ts  DbFieldType">
     <h4>DbFieldDefinition</h4>
+    
     <p class="muted">type • <code>node_modules/@ankhorage/contracts/dist/db.d.ts:96:1</code></p>
+    
     
     <p><strong>Export paths:</strong> <code>src/index.ts</code></p>
     <div><strong>Related symbols:</strong> <ul class="chips"><li class="chip">DbFieldType</li></ul></div>
@@ -455,17 +491,21 @@
           </tr>
     </tbody>
   </table>
-  </article><article class="item" id="symbol-dbfieldtype" data-search="DbFieldType unknown node_modules/@ankhorage/contracts/dist/db.d.ts ">
+  </article><article class="item" id="symbol-dbfieldtype" data-search="DbFieldType  unknown node_modules/@ankhorage/contracts/dist/db.d.ts ">
     <h4>DbFieldType</h4>
+    
     <p class="muted">unknown • <code>node_modules/@ankhorage/contracts/dist/db.d.ts:95:1</code></p>
+    
     
     <p><strong>Export paths:</strong> <code>src/index.ts</code></p>
     <div><strong>Related symbols:</strong> <span class="empty">None</span></div>
     
     
-  </article><article class="item" id="symbol-dbrealtimeadapter" data-search="DbRealtimeAdapter type node_modules/@ankhorage/contracts/dist/db.d.ts  DbChangeListener DbCollectionSubscriptionInput DbRecordSubscriptionInput DbSubscription">
+  </article><article class="item" id="symbol-dbrealtimeadapter" data-search="DbRealtimeAdapter  type node_modules/@ankhorage/contracts/dist/db.d.ts  DbChangeListener DbCollectionSubscriptionInput DbRecordSubscriptionInput DbSubscription">
     <h4>DbRealtimeAdapter</h4>
+    
     <p class="muted">type • <code>node_modules/@ankhorage/contracts/dist/db.d.ts:89:1</code></p>
+    
     
     <p><strong>Export paths:</strong> <code>src/index.ts</code></p>
     <div><strong>Related symbols:</strong> <ul class="chips"><li class="chip">DbChangeListener</li><li class="chip">DbCollectionSubscriptionInput</li><li class="chip">DbRecordSubscriptionInput</li><li class="chip">DbSubscription</li></ul></div>
@@ -482,9 +522,11 @@
           </tr>
     </tbody>
   </table>
-  </article><article class="item" id="symbol-dbrecordsubscriptioninput" data-search="DbRecordSubscriptionInput type node_modules/@ankhorage/contracts/dist/db.d.ts ">
+  </article><article class="item" id="symbol-dbrecordsubscriptioninput" data-search="DbRecordSubscriptionInput  type node_modules/@ankhorage/contracts/dist/db.d.ts ">
     <h4>DbRecordSubscriptionInput</h4>
+    
     <p class="muted">type • <code>node_modules/@ankhorage/contracts/dist/db.d.ts:85:1</code></p>
+    
     
     <p><strong>Export paths:</strong> <code>src/index.ts</code></p>
     <div><strong>Related symbols:</strong> <span class="empty">None</span></div>
@@ -519,9 +561,11 @@
           </tr>
     </tbody>
   </table>
-  </article><article class="item" id="symbol-dbsubscription" data-search="DbSubscription type node_modules/@ankhorage/contracts/dist/db.d.ts ">
+  </article><article class="item" id="symbol-dbsubscription" data-search="DbSubscription  type node_modules/@ankhorage/contracts/dist/db.d.ts ">
     <h4>DbSubscription</h4>
+    
     <p class="muted">type • <code>node_modules/@ankhorage/contracts/dist/db.d.ts:81:1</code></p>
+    
     
     <p><strong>Export paths:</strong> <code>src/index.ts</code></p>
     <div><strong>Related symbols:</strong> <span class="empty">None</span></div>
@@ -542,9 +586,11 @@
             </section>
             <section>
               <h3>src/adapter.ts</h3>
-              <article class="item" id="symbol-createsupabasedbadapter" data-search="createSupabaseDbAdapter function src/adapter.ts  SupabaseDbAdapter SupabaseDbAdapterOptions (options: SupabaseDbAdapterOptions) =&gt; SupabaseDbAdapter">
+              <article class="item" id="symbol-createsupabasedbadapter" data-search="createSupabaseDbAdapter  function src/adapter.ts  SupabaseDbAdapter SupabaseDbAdapterOptions (options: SupabaseDbAdapterOptions) =&gt; SupabaseDbAdapter">
     <h4>createSupabaseDbAdapter</h4>
+    
     <p class="muted">function • <code>src/adapter.ts:34:1</code></p>
+    
     
     <p><strong>Export paths:</strong> <code>src/index.ts</code></p>
     <div><strong>Related symbols:</strong> <ul class="chips"><li class="chip">SupabaseDbAdapter</li><li class="chip">SupabaseDbAdapterOptions</li></ul></div>
@@ -569,9 +615,11 @@
             </section>
             <section>
               <h3>src/admin.ts</h3>
-              <article class="item" id="symbol-createsupabasedbadminadapter" data-search="createSupabaseDbAdminAdapter function src/admin.ts  DbAdminAdapter SupabaseDbAdminAdapterOptions (options: SupabaseDbAdminAdapterOptions) =&gt; DbAdminAdapter">
+              <article class="item" id="symbol-createsupabasedbadminadapter" data-search="createSupabaseDbAdminAdapter  function src/admin.ts  DbAdminAdapter SupabaseDbAdminAdapterOptions (options: SupabaseDbAdminAdapterOptions) =&gt; DbAdminAdapter">
     <h4>createSupabaseDbAdminAdapter</h4>
+    
     <p class="muted">function • <code>src/admin.ts:20:1</code></p>
+    
     
     <p><strong>Export paths:</strong> <code>src/index.ts</code></p>
     <div><strong>Related symbols:</strong> <ul class="chips"><li class="chip">DbAdminAdapter</li><li class="chip">SupabaseDbAdminAdapterOptions</li></ul></div>
@@ -596,9 +644,11 @@
             </section>
             <section>
               <h3>src/realtime.ts</h3>
-              <article class="item" id="symbol-normalizerealtimeevent" data-search="normalizeRealtimeEvent function src/realtime.ts  DbChangeEvent SupabaseRealtimePayload (payload: SupabaseRealtimePayload, fallbackTable: string, fallbackSchema: string) =&gt; DbChangeEvent&lt;TRecord&gt; | null">
+              <article class="item" id="symbol-normalizerealtimeevent" data-search="normalizeRealtimeEvent  function src/realtime.ts  DbChangeEvent SupabaseRealtimePayload (payload: SupabaseRealtimePayload, fallbackTable: string, fallbackSchema: string) =&gt; DbChangeEvent&lt;TRecord&gt; | null">
     <h4>normalizeRealtimeEvent</h4>
+    
     <p class="muted">function • <code>src/realtime.ts:37:1</code></p>
+    
     
     <p><strong>Export paths:</strong> <code>src/index.ts</code></p>
     <div><strong>Related symbols:</strong> <ul class="chips"><li class="chip">DbChangeEvent</li><li class="chip">SupabaseRealtimePayload</li></ul></div>
@@ -633,25 +683,31 @@
             </section>
             <section>
               <h3>src/types.ts</h3>
-              <article class="item" id="symbol-dbadminsqlexecutionresult" data-search="DbAdminSqlExecutionResult unknown src/types.ts ">
+              <article class="item" id="symbol-dbadminsqlexecutionresult" data-search="DbAdminSqlExecutionResult  unknown src/types.ts ">
     <h4>DbAdminSqlExecutionResult</h4>
+    
     <p class="muted">unknown • <code>src/types.ts:57:1</code></p>
     
+    
     <p><strong>Export paths:</strong> <code>src/index.ts</code></p>
     <div><strong>Related symbols:</strong> <span class="empty">None</span></div>
     
     
-  </article><article class="item" id="symbol-supabasedbadapter" data-search="SupabaseDbAdapter unknown src/types.ts ">
+  </article><article class="item" id="symbol-supabasedbadapter" data-search="SupabaseDbAdapter  unknown src/types.ts ">
     <h4>SupabaseDbAdapter</h4>
+    
     <p class="muted">unknown • <code>src/types.ts:68:1</code></p>
     
+    
     <p><strong>Export paths:</strong> <code>src/index.ts</code></p>
     <div><strong>Related symbols:</strong> <span class="empty">None</span></div>
     
     
-  </article><article class="item" id="symbol-supabasedbadapteroptions" data-search="SupabaseDbAdapterOptions type src/types.ts  SupabaseRealtimeClient">
+  </article><article class="item" id="symbol-supabasedbadapteroptions" data-search="SupabaseDbAdapterOptions  type src/types.ts  SupabaseRealtimeClient">
     <h4>SupabaseDbAdapterOptions</h4>
+    
     <p class="muted">type • <code>src/types.ts:40:1</code></p>
+    
     
     <p><strong>Export paths:</strong> <code>src/index.ts</code></p>
     <div><strong>Related symbols:</strong> <ul class="chips"><li class="chip">SupabaseRealtimeClient</li></ul></div>
@@ -698,17 +754,21 @@
           </tr>
     </tbody>
   </table>
-  </article><article class="item" id="symbol-supabasedbadminadapter" data-search="SupabaseDbAdminAdapter unknown src/types.ts ">
+  </article><article class="item" id="symbol-supabasedbadminadapter" data-search="SupabaseDbAdminAdapter  unknown src/types.ts ">
     <h4>SupabaseDbAdminAdapter</h4>
+    
     <p class="muted">unknown • <code>src/types.ts:69:1</code></p>
+    
     
     <p><strong>Export paths:</strong> <code>src/index.ts</code></p>
     <div><strong>Related symbols:</strong> <span class="empty">None</span></div>
     
     
-  </article><article class="item" id="symbol-supabasedbadminadapteroptions" data-search="SupabaseDbAdminAdapterOptions type src/types.ts  DbAdminSqlExecutionResult">
+  </article><article class="item" id="symbol-supabasedbadminadapteroptions" data-search="SupabaseDbAdminAdapterOptions  type src/types.ts  DbAdminSqlExecutionResult">
     <h4>SupabaseDbAdminAdapterOptions</h4>
+    
     <p class="muted">type • <code>src/types.ts:49:1</code></p>
+    
     
     <p><strong>Export paths:</strong> <code>src/index.ts</code></p>
     <div><strong>Related symbols:</strong> <ul class="chips"><li class="chip">DbAdminSqlExecutionResult</li></ul></div>
@@ -749,9 +809,11 @@
           </tr>
     </tbody>
   </table>
-  </article><article class="item" id="symbol-supabaserealtimeclient" data-search="SupabaseRealtimeClient type src/types.ts ">
+  </article><article class="item" id="symbol-supabaserealtimeclient" data-search="SupabaseRealtimeClient  type src/types.ts ">
     <h4>SupabaseRealtimeClient</h4>
+    
     <p class="muted">type • <code>src/types.ts:25:1</code></p>
+    
     
     <p><strong>Export paths:</strong> <code>src/index.ts</code></p>
     <div><strong>Related symbols:</strong> <span class="empty">None</span></div>
@@ -774,9 +836,11 @@
           </tr>
     </tbody>
   </table>
-  </article><article class="item" id="symbol-supabaserealtimepayload" data-search="SupabaseRealtimePayload type src/types.ts ">
+  </article><article class="item" id="symbol-supabaserealtimepayload" data-search="SupabaseRealtimePayload  type src/types.ts ">
     <h4>SupabaseRealtimePayload</h4>
+    
     <p class="muted">type • <code>src/types.ts:30:1</code></p>
+    
     
     <p><strong>Export paths:</strong> <code>src/index.ts</code></p>
     <div><strong>Related symbols:</strong> <span class="empty">None</span></div>
@@ -842,66 +906,66 @@
     <h3>Architecture overview</h3>
     <p class="muted"><code>diagrams/architecture-overview.mmd</code></p>
     <div class="mermaid">graph TD
-  package__ankhorage_supabase_db[&quot;@ankhorage/supabase-db&quot;]
+  package__ankhorage_db_supabase[&quot;@ankhorage/db-supabase&quot;]
   entrypoint_src_index_ts[&quot;src/index.ts&quot;]
-  package__ankhorage_supabase_db --&gt; entrypoint_src_index_ts
+  package__ankhorage_db_supabase --&gt; entrypoint_src_index_ts
   module_src_adapter_ts[&quot;src/adapter.ts&quot;]
-  package__ankhorage_supabase_db -.-&gt; module_src_adapter_ts
+  package__ankhorage_db_supabase -.-&gt; module_src_adapter_ts
   module_src_adapter_ts --&gt; module_src_errors_ts
   module_src_adapter_ts --&gt; module_src_query_ts
   module_src_adapter_ts --&gt; module_src_realtime_ts
   module_src_adapter_ts --&gt; module_src_types_ts
   module_src_adapter_ts --&gt; module_src_validation_ts
   module_src_admin_ts[&quot;src/admin.ts&quot;]
-  package__ankhorage_supabase_db -.-&gt; module_src_admin_ts
+  package__ankhorage_db_supabase -.-&gt; module_src_admin_ts
   module_src_admin_ts --&gt; module_src_types_ts
   module_src_admin_ts --&gt; module_src_validation_ts
   module_src_errors_ts[&quot;src/errors.ts&quot;]
-  package__ankhorage_supabase_db -.-&gt; module_src_errors_ts
+  package__ankhorage_db_supabase -.-&gt; module_src_errors_ts
   module_src_index_ts[&quot;src/index.ts&quot;]
   module_src_query_ts[&quot;src/query.ts&quot;]
-  package__ankhorage_supabase_db -.-&gt; module_src_query_ts
+  package__ankhorage_db_supabase -.-&gt; module_src_query_ts
   module_src_query_ts --&gt; module_src_validation_ts
   module_src_realtime_ts[&quot;src/realtime.ts&quot;]
-  package__ankhorage_supabase_db -.-&gt; module_src_realtime_ts
+  package__ankhorage_db_supabase -.-&gt; module_src_realtime_ts
   module_src_realtime_ts --&gt; module_src_types_ts
   module_src_realtime_ts --&gt; module_src_validation_ts
   module_src_types_ts[&quot;src/types.ts&quot;]
-  package__ankhorage_supabase_db -.-&gt; module_src_types_ts
+  package__ankhorage_db_supabase -.-&gt; module_src_types_ts
   module_src_validation_ts[&quot;src/validation.ts&quot;]
-  package__ankhorage_supabase_db -.-&gt; module_src_validation_ts
+  package__ankhorage_db_supabase -.-&gt; module_src_validation_ts
 </div>
     <details>
       <summary>View Mermaid source</summary>
       <pre>graph TD
-  package__ankhorage_supabase_db[&quot;@ankhorage/supabase-db&quot;]
+  package__ankhorage_db_supabase[&quot;@ankhorage/db-supabase&quot;]
   entrypoint_src_index_ts[&quot;src/index.ts&quot;]
-  package__ankhorage_supabase_db --&gt; entrypoint_src_index_ts
+  package__ankhorage_db_supabase --&gt; entrypoint_src_index_ts
   module_src_adapter_ts[&quot;src/adapter.ts&quot;]
-  package__ankhorage_supabase_db -.-&gt; module_src_adapter_ts
+  package__ankhorage_db_supabase -.-&gt; module_src_adapter_ts
   module_src_adapter_ts --&gt; module_src_errors_ts
   module_src_adapter_ts --&gt; module_src_query_ts
   module_src_adapter_ts --&gt; module_src_realtime_ts
   module_src_adapter_ts --&gt; module_src_types_ts
   module_src_adapter_ts --&gt; module_src_validation_ts
   module_src_admin_ts[&quot;src/admin.ts&quot;]
-  package__ankhorage_supabase_db -.-&gt; module_src_admin_ts
+  package__ankhorage_db_supabase -.-&gt; module_src_admin_ts
   module_src_admin_ts --&gt; module_src_types_ts
   module_src_admin_ts --&gt; module_src_validation_ts
   module_src_errors_ts[&quot;src/errors.ts&quot;]
-  package__ankhorage_supabase_db -.-&gt; module_src_errors_ts
+  package__ankhorage_db_supabase -.-&gt; module_src_errors_ts
   module_src_index_ts[&quot;src/index.ts&quot;]
   module_src_query_ts[&quot;src/query.ts&quot;]
-  package__ankhorage_supabase_db -.-&gt; module_src_query_ts
+  package__ankhorage_db_supabase -.-&gt; module_src_query_ts
   module_src_query_ts --&gt; module_src_validation_ts
   module_src_realtime_ts[&quot;src/realtime.ts&quot;]
-  package__ankhorage_supabase_db -.-&gt; module_src_realtime_ts
+  package__ankhorage_db_supabase -.-&gt; module_src_realtime_ts
   module_src_realtime_ts --&gt; module_src_types_ts
   module_src_realtime_ts --&gt; module_src_validation_ts
   module_src_types_ts[&quot;src/types.ts&quot;]
-  package__ankhorage_supabase_db -.-&gt; module_src_types_ts
+  package__ankhorage_db_supabase -.-&gt; module_src_types_ts
   module_src_validation_ts[&quot;src/validation.ts&quot;]
-  package__ankhorage_supabase_db -.-&gt; module_src_validation_ts
+  package__ankhorage_db_supabase -.-&gt; module_src_validation_ts
 </pre>
     </details>
   </article><article class="item" data-search="Module relationships diagrams/module-relationships.mmd">
@@ -1208,6 +1272,11 @@
     </details>
   </article>
     </section>
+          <section class="panel" data-search="donation sponsor support">
+            <h2>Donation</h2>
+            <p>If this project is useful to you, you can support its continued development.</p>
+            <p><a href="https://github.com/sponsors/ankhorage">Support @ankhorage</a></p>
+          </section>
         </section>
         <section id="view-src-adapter-ts" class="view" data-view="src/adapter.ts" hidden>
     <section class="panel">
@@ -1216,59 +1285,59 @@
     <h3>createSupabaseDbAdapter</h3>
     <p class="muted"><code>src/adapter.ts:34:1</code></p>
     <p class="empty">No description available.</p>
-  </article><article class="item" data-search="createBaseAdapter src/adapter.ts ">
+</article><article class="item" data-search="createBaseAdapter src/adapter.ts ">
     <h3>createBaseAdapter</h3>
     <p class="muted"><code>src/adapter.ts:47:1</code></p>
     <p class="empty">No description available.</p>
-  </article><article class="item" data-search="deleteRows src/adapter.ts ">
+</article><article class="item" data-search="deleteRows src/adapter.ts ">
     <h3>deleteRows</h3>
     <p class="muted"><code>src/adapter.ts:72:1</code></p>
     <p class="empty">No description available.</p>
-  </article><article class="item" data-search="findRowById src/adapter.ts ">
+</article><article class="item" data-search="findRowById src/adapter.ts ">
     <h3>findRowById</h3>
     <p class="muted"><code>src/adapter.ts:82:1</code></p>
     <p class="empty">No description available.</p>
-  </article><article class="item" data-search="insertRows src/adapter.ts ">
+</article><article class="item" data-search="insertRows src/adapter.ts ">
     <h3>insertRows</h3>
     <p class="muted"><code>src/adapter.ts:105:1</code></p>
     <p class="empty">No description available.</p>
-  </article><article class="item" data-search="normalizeConfig src/adapter.ts ">
+</article><article class="item" data-search="normalizeConfig src/adapter.ts ">
     <h3>normalizeConfig</h3>
     <p class="muted"><code>src/adapter.ts:116:1</code></p>
     <p class="empty">No description available.</p>
-  </article><article class="item" data-search="requestRows src/adapter.ts ">
+</article><article class="item" data-search="requestRows src/adapter.ts ">
     <h3>requestRows</h3>
     <p class="muted"><code>src/adapter.ts:131:1</code></p>
     <p class="empty">No description available.</p>
-  </article><article class="item" data-search="selectRows src/adapter.ts ">
+</article><article class="item" data-search="selectRows src/adapter.ts ">
     <h3>selectRows</h3>
     <p class="muted"><code>src/adapter.ts:163:1</code></p>
     <p class="empty">No description available.</p>
-  </article><article class="item" data-search="updateRows src/adapter.ts ">
+</article><article class="item" data-search="updateRows src/adapter.ts ">
     <h3>updateRows</h3>
     <p class="muted"><code>src/adapter.ts:170:1</code></p>
     <p class="empty">No description available.</p>
-  </article><article class="item" data-search="validateRequiredFilters src/adapter.ts ">
+</article><article class="item" data-search="validateRequiredFilters src/adapter.ts ">
     <h3>validateRequiredFilters</h3>
     <p class="muted"><code>src/adapter.ts:183:1</code></p>
     <p class="empty">No description available.</p>
-  </article><article class="item" data-search="createHeaders src/adapter.ts ">
+</article><article class="item" data-search="createHeaders src/adapter.ts ">
     <h3>createHeaders</h3>
     <p class="muted"><code>src/adapter.ts:202:1</code></p>
     <p class="empty">No description available.</p>
-  </article><article class="item" data-search="readJsonBody src/adapter.ts ">
+</article><article class="item" data-search="readJsonBody src/adapter.ts ">
     <h3>readJsonBody</h3>
     <p class="muted"><code>src/adapter.ts:219:1</code></p>
     <p class="empty">No description available.</p>
-  </article><article class="item" data-search="normalizeRecords src/adapter.ts ">
+</article><article class="item" data-search="normalizeRecords src/adapter.ts ">
     <h3>normalizeRecords</h3>
     <p class="muted"><code>src/adapter.ts:229:1</code></p>
     <p class="empty">No description available.</p>
-  </article><article class="item" data-search="isRecord src/adapter.ts ">
+</article><article class="item" data-search="isRecord src/adapter.ts ">
     <h3>isRecord</h3>
     <p class="muted"><code>src/adapter.ts:235:1</code></p>
     <p class="empty">No description available.</p>
-  </article>
+</article>
     </section>
   </section><section id="view-src-admin-ts" class="view" data-view="src/admin.ts" hidden>
     <section class="panel">
@@ -1277,39 +1346,39 @@
     <h3>createSupabaseDbAdminAdapter</h3>
     <p class="muted"><code>src/admin.ts:20:1</code></p>
     <p class="empty">No description available.</p>
-  </article><article class="item" data-search="normalizeAdminConfig src/admin.ts ">
+</article><article class="item" data-search="normalizeAdminConfig src/admin.ts ">
     <h3>normalizeAdminConfig</h3>
     <p class="muted"><code>src/admin.ts:61:1</code></p>
     <p class="empty">No description available.</p>
-  </article><article class="item" data-search="generateCreateCollectionSql src/admin.ts ">
+</article><article class="item" data-search="generateCreateCollectionSql src/admin.ts ">
     <h3>generateCreateCollectionSql</h3>
     <p class="muted"><code>src/admin.ts:79:1</code></p>
     <p class="empty">No description available.</p>
-  </article><article class="item" data-search="generateDeleteCollectionSql src/admin.ts ">
+</article><article class="item" data-search="generateDeleteCollectionSql src/admin.ts ">
     <h3>generateDeleteCollectionSql</h3>
     <p class="muted"><code>src/admin.ts:107:1</code></p>
     <p class="empty">No description available.</p>
-  </article><article class="item" data-search="executeSql src/admin.ts ">
+</article><article class="item" data-search="executeSql src/admin.ts ">
     <h3>executeSql</h3>
     <p class="muted"><code>src/admin.ts:125:1</code></p>
     <p class="empty">No description available.</p>
-  </article><article class="item" data-search="formatField src/admin.ts ">
+</article><article class="item" data-search="formatField src/admin.ts ">
     <h3>formatField</h3>
     <p class="muted"><code>src/admin.ts:156:1</code></p>
     <p class="empty">No description available.</p>
-  </article><article class="item" data-search="mapFieldType src/admin.ts ">
+</article><article class="item" data-search="mapFieldType src/admin.ts ">
     <h3>mapFieldType</h3>
     <p class="muted"><code>src/admin.ts:166:1</code></p>
     <p class="empty">No description available.</p>
-  </article><article class="item" data-search="formatDefaultValue src/admin.ts ">
+</article><article class="item" data-search="formatDefaultValue src/admin.ts ">
     <h3>formatDefaultValue</h3>
     <p class="muted"><code>src/admin.ts:183:1</code></p>
     <p class="empty">No description available.</p>
-  </article><article class="item" data-search="createAdminError src/admin.ts ">
+</article><article class="item" data-search="createAdminError src/admin.ts ">
     <h3>createAdminError</h3>
     <p class="muted"><code>src/admin.ts:199:1</code></p>
     <p class="empty">No description available.</p>
-  </article>
+</article>
     </section>
   </section><section id="view-src-errors-ts" class="view" data-view="src/errors.ts" hidden>
     <section class="panel">
@@ -1318,23 +1387,23 @@
     <h3>createDbError</h3>
     <p class="muted"><code>src/errors.ts:3:1</code></p>
     <p class="empty">No description available.</p>
-  </article><article class="item" data-search="mapNetworkError src/errors.ts ">
+</article><article class="item" data-search="mapNetworkError src/errors.ts ">
     <h3>mapNetworkError</h3>
     <p class="muted"><code>src/errors.ts:7:1</code></p>
     <p class="empty">No description available.</p>
-  </article><article class="item" data-search="mapHttpError src/errors.ts ">
+</article><article class="item" data-search="mapHttpError src/errors.ts ">
     <h3>mapHttpError</h3>
     <p class="muted"><code>src/errors.ts:11:1</code></p>
     <p class="empty">No description available.</p>
-  </article><article class="item" data-search="readProviderMessage src/errors.ts ">
+</article><article class="item" data-search="readProviderMessage src/errors.ts ">
     <h3>readProviderMessage</h3>
     <p class="muted"><code>src/errors.ts:45:1</code></p>
     <p class="empty">No description available.</p>
-  </article><article class="item" data-search="isRecord src/errors.ts ">
+</article><article class="item" data-search="isRecord src/errors.ts ">
     <h3>isRecord</h3>
     <p class="muted"><code>src/errors.ts:64:1</code></p>
     <p class="empty">No description available.</p>
-  </article>
+</article>
     </section>
   </section><section id="view-src-query-ts" class="view" data-view="src/query.ts" hidden>
     <section class="panel">
@@ -1343,43 +1412,43 @@
     <h3>buildSelectUrl</h3>
     <p class="muted"><code>src/query.ts:5:1</code></p>
     <p class="empty">No description available.</p>
-  </article><article class="item" data-search="buildMutationUrl src/query.ts ">
+</article><article class="item" data-search="buildMutationUrl src/query.ts ">
     <h3>buildMutationUrl</h3>
     <p class="muted"><code>src/query.ts:18:1</code></p>
     <p class="empty">No description available.</p>
-  </article><article class="item" data-search="applyFilters src/query.ts ">
+</article><article class="item" data-search="applyFilters src/query.ts ">
     <h3>applyFilters</h3>
     <p class="muted"><code>src/query.ts:31:1</code></p>
     <p class="empty">No description available.</p>
-  </article><article class="item" data-search="applySort src/query.ts ">
+</article><article class="item" data-search="applySort src/query.ts ">
     <h3>applySort</h3>
     <p class="muted"><code>src/query.ts:38:1</code></p>
     <p class="empty">No description available.</p>
-  </article><article class="item" data-search="applyPage src/query.ts ">
+</article><article class="item" data-search="applyPage src/query.ts ">
     <h3>applyPage</h3>
     <p class="muted"><code>src/query.ts:53:1</code></p>
     <p class="empty">No description available.</p>
-  </article><article class="item" data-search="formatColumns src/query.ts ">
+</article><article class="item" data-search="formatColumns src/query.ts ">
     <h3>formatColumns</h3>
     <p class="muted"><code>src/query.ts:63:1</code></p>
     <p class="empty">No description available.</p>
-  </article><article class="item" data-search="formatFilter src/query.ts ">
+</article><article class="item" data-search="formatFilter src/query.ts ">
     <h3>formatFilter</h3>
     <p class="muted"><code>src/query.ts:71:1</code></p>
     <p class="empty">No description available.</p>
-  </article><article class="item" data-search="formatInValue src/query.ts ">
+</article><article class="item" data-search="formatInValue src/query.ts ">
     <h3>formatInValue</h3>
     <p class="muted"><code>src/query.ts:96:1</code></p>
     <p class="empty">No description available.</p>
-  </article><article class="item" data-search="formatLikeValue src/query.ts ">
+</article><article class="item" data-search="formatLikeValue src/query.ts ">
     <h3>formatLikeValue</h3>
     <p class="muted"><code>src/query.ts:104:1</code></p>
     <p class="empty">No description available.</p>
-  </article><article class="item" data-search="formatValue src/query.ts ">
+</article><article class="item" data-search="formatValue src/query.ts ">
     <h3>formatValue</h3>
     <p class="muted"><code>src/query.ts:108:1</code></p>
     <p class="empty">No description available.</p>
-  </article>
+</article>
     </section>
   </section><section id="view-src-realtime-ts" class="view" data-view="src/realtime.ts" hidden>
     <section class="panel">
@@ -1388,35 +1457,35 @@
     <h3>createRealtimeApi</h3>
     <p class="muted"><code>src/realtime.ts:20:1</code></p>
     <p class="empty">No description available.</p>
-  </article><article class="item" data-search="normalizeRealtimeEvent src/realtime.ts ">
+</article><article class="item" data-search="normalizeRealtimeEvent src/realtime.ts ">
     <h3>normalizeRealtimeEvent</h3>
     <p class="muted"><code>src/realtime.ts:37:1</code></p>
     <p class="empty">No description available.</p>
-  </article><article class="item" data-search="createCollectionSubscription src/realtime.ts ">
+</article><article class="item" data-search="createCollectionSubscription src/realtime.ts ">
     <h3>createCollectionSubscription</h3>
     <p class="muted"><code>src/realtime.ts:57:1</code></p>
     <p class="empty">No description available.</p>
-  </article><article class="item" data-search="createRecordSubscription src/realtime.ts ">
+</article><article class="item" data-search="createRecordSubscription src/realtime.ts ">
     <h3>createRecordSubscription</h3>
     <p class="muted"><code>src/realtime.ts:67:1</code></p>
     <p class="empty">No description available.</p>
-  </article><article class="item" data-search="createSubscription src/realtime.ts ">
+</article><article class="item" data-search="createSubscription src/realtime.ts ">
     <h3>createSubscription</h3>
     <p class="muted"><code>src/realtime.ts:86:1</code></p>
     <p class="empty">No description available.</p>
-  </article><article class="item" data-search="isRecord src/realtime.ts ">
+</article><article class="item" data-search="isRecord src/realtime.ts ">
     <h3>isRecord</h3>
     <p class="muted"><code>src/realtime.ts:108:1</code></p>
     <p class="empty">No description available.</p>
-  </article><article class="item" data-search="normalizeKind src/realtime.ts ">
+</article><article class="item" data-search="normalizeKind src/realtime.ts ">
     <h3>normalizeKind</h3>
     <p class="muted"><code>src/realtime.ts:112:1</code></p>
     <p class="empty">No description available.</p>
-  </article><article class="item" data-search="normalizeRecord src/realtime.ts ">
+</article><article class="item" data-search="normalizeRecord src/realtime.ts ">
     <h3>normalizeRecord</h3>
     <p class="muted"><code>src/realtime.ts:125:1</code></p>
     <p class="empty">No description available.</p>
-  </article>
+</article>
     </section>
   </section><section id="view-src-validation-ts" class="view" data-view="src/validation.ts" hidden>
     <section class="panel">
@@ -1425,23 +1494,23 @@
     <h3>validateUrl</h3>
     <p class="muted"><code>src/validation.ts:3:1</code></p>
     <p class="empty">No description available.</p>
-  </article><article class="item" data-search="validateKey src/validation.ts ">
+</article><article class="item" data-search="validateKey src/validation.ts ">
     <h3>validateKey</h3>
     <p class="muted"><code>src/validation.ts:19:1</code></p>
     <p class="empty">No description available.</p>
-  </article><article class="item" data-search="validateIdentifier src/validation.ts ">
+</article><article class="item" data-search="validateIdentifier src/validation.ts ">
     <h3>validateIdentifier</h3>
     <p class="muted"><code>src/validation.ts:29:1</code></p>
     <p class="empty">No description available.</p>
-  </article><article class="item" data-search="validateFilters src/validation.ts ">
+</article><article class="item" data-search="validateFilters src/validation.ts ">
     <h3>validateFilters</h3>
     <p class="muted"><code>src/validation.ts:43:1</code></p>
     <p class="empty">No description available.</p>
-  </article><article class="item" data-search="quoteIdentifier src/validation.ts ">
+</article><article class="item" data-search="quoteIdentifier src/validation.ts ">
     <h3>quoteIdentifier</h3>
     <p class="muted"><code>src/validation.ts:53:1</code></p>
     <p class="empty">No description available.</p>
-  </article>
+</article>
     </section>
   </section>
       </main>

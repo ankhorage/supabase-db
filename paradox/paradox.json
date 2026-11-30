@@ -1,9 +1,13 @@
 {
-  "packageName": "@ankhorage/supabase-db",
-  "packageId": "@ankhorage/supabase-db",
-  "description": "Provider-neutral Supabase database adapter exposing typed CRUD, schema management, and realtime subscriptions.",
-  "collaborators": null,
-  "donation": null,
+  "packageName": "@ankhorage/db-supabase",
+  "packageId": "@ankhorage/db-supabase",
+  "description": "Adapts Supabase Postgres to portable Ankhorage database contracts with CRUD, administration, query, and optional realtime behavior.",
+  "purpose": "Provide a Supabase-backed database boundary without coupling consumers to provider-specific query and realtime details.",
+  "productDocumentation": null,
+  "collaborators": true,
+  "donation": {
+    "account": "ankhorage"
+  },
   "badges": [
     {
       "id": "license",
@@ -14,7 +18,7 @@
     {
       "id": "npm",
       "label": "npm",
-      "value": "v1.0.20",
+      "value": "v2.0.0",
       "color": "cb3837"
     },
     {
@@ -50,21 +54,45 @@
     {
       "id": "tests",
       "label": "tests",
-      "value": "checked",
-      "color": "0a7f3f"
+      "value": "configured",
+      "color": "6f42c1"
     },
     {
       "id": "docs",
-      "label": "docs",
-      "value": "paradox",
-      "color": "0f766e"
+      "label": "paradox",
+      "value": "warnings",
+      "color": "ca8a04"
     }
   ],
-  "usage": null,
-  "readmeUsageDescription": null,
-  "readmeUsage": [],
-  "readmeCli": null,
-  "readmeConfig": null,
+  "usage": {
+    "packageName": "@ankhorage/db-supabase",
+    "command": null
+  },
+  "usageEntries": [],
+  "exampleCount": 0,
+  "findings": [
+    {
+      "ruleId": "documentation.public-function.description",
+      "severity": "warning",
+      "message": "Exported function createSupabaseDbAdapter has no documentation description.",
+      "sourcePath": "src/adapter.ts",
+      "line": 34
+    },
+    {
+      "ruleId": "documentation.public-function.description",
+      "severity": "warning",
+      "message": "Exported function createSupabaseDbAdminAdapter has no documentation description.",
+      "sourcePath": "src/admin.ts",
+      "line": 20
+    },
+    {
+      "ruleId": "documentation.public-function.description",
+      "severity": "warning",
+      "message": "Exported function normalizeRealtimeEvent has no documentation description.",
+      "sourcePath": "src/realtime.ts",
+      "line": 37
+    }
+  ],
   "config": null,
   "entrypoints": [
     "src/index.ts"
@@ -189,9 +217,11 @@
   "exports": [
     {
       "name": "createSupabaseDbAdapter",
+      "title": null,
       "description": null,
       "isReadme": false,
-      "examples": [],
+      "see": [],
+      "security": [],
       "kind": "function",
       "modulePath": "src/adapter.ts",
       "sourceLocation": {
@@ -226,9 +256,11 @@
     },
     {
       "name": "createSupabaseDbAdminAdapter",
+      "title": null,
       "description": null,
       "isReadme": false,
-      "examples": [],
+      "see": [],
+      "security": [],
       "kind": "function",
       "modulePath": "src/admin.ts",
       "sourceLocation": {
@@ -263,9 +295,11 @@
     },
     {
       "name": "DbAdminAdapter",
+      "title": null,
       "description": null,
       "isReadme": false,
-      "examples": [],
+      "see": [],
+      "security": [],
       "kind": "type",
       "modulePath": "node_modules/@ankhorage/contracts/dist/db.d.ts",
       "sourceLocation": {
@@ -323,9 +357,11 @@
     },
     {
       "name": "DbAdminResult",
+      "title": null,
       "description": null,
       "isReadme": false,
-      "examples": [],
+      "see": [],
+      "security": [],
       "kind": "unknown",
       "modulePath": "node_modules/@ankhorage/contracts/dist/db.d.ts",
       "sourceLocation": {
@@ -343,9 +379,11 @@
     },
     {
       "name": "DbAdminSqlExecutionResult",
+      "title": null,
       "description": null,
       "isReadme": false,
-      "examples": [],
+      "see": [],
+      "security": [],
       "kind": "unknown",
       "modulePath": "src/types.ts",
       "sourceLocation": {
@@ -363,9 +401,11 @@
     },
     {
       "name": "DbChangeEvent",
+      "title": null,
       "description": null,
       "isReadme": false,
-      "examples": [],
+      "see": [],
+      "security": [],
       "kind": "type",
       "modulePath": "node_modules/@ankhorage/contracts/dist/db.d.ts",
       "sourceLocation": {
@@ -428,9 +468,11 @@
     },
     {
       "name": "DbChangeKind",
+      "title": null,
       "description": null,
       "isReadme": false,
-      "examples": [],
+      "see": [],
+      "security": [],
       "kind": "unknown",
       "modulePath": "node_modules/@ankhorage/contracts/dist/db.d.ts",
       "sourceLocation": {
@@ -448,9 +490,11 @@
     },
     {
       "name": "DbChangeListener",
+      "title": null,
       "description": null,
       "isReadme": false,
-      "examples": [],
+      "see": [],
+      "security": [],
       "kind": "unknown",
       "modulePath": "node_modules/@ankhorage/contracts/dist/db.d.ts",
       "sourceLocation": {
@@ -468,9 +512,11 @@
     },
     {
       "name": "DbCollectionDefinition",
+      "title": null,
       "description": null,
       "isReadme": false,
-      "examples": [],
+      "see": [],
+      "security": [],
       "kind": "type",
       "modulePath": "node_modules/@ankhorage/contracts/dist/db.d.ts",
       "sourceLocation": {
@@ -519,9 +565,11 @@
     },
     {
       "name": "DbCollectionReference",
+      "title": null,
       "description": null,
       "isReadme": false,
-      "examples": [],
+      "see": [],
+      "security": [],
       "kind": "type",
       "modulePath": "node_modules/@ankhorage/contracts/dist/db.d.ts",
       "sourceLocation": {
@@ -554,9 +602,11 @@
     },
     {
       "name": "DbCollectionSubscriptionInput",
+      "title": null,
       "description": null,
       "isReadme": false,
-      "examples": [],
+      "see": [],
+      "security": [],
       "kind": "unknown",
       "modulePath": "node_modules/@ankhorage/contracts/dist/db.d.ts",
       "sourceLocation": {
@@ -574,9 +624,11 @@
     },
     {
       "name": "DbFieldDefinition",
+      "title": null,
       "description": null,
       "isReadme": false,
-      "examples": [],
+      "see": [],
+      "security": [],
       "kind": "type",
       "modulePath": "node_modules/@ankhorage/contracts/dist/db.d.ts",
       "sourceLocation": {
@@ -632,9 +684,11 @@
     },
     {
       "name": "DbFieldType",
+      "title": null,
       "description": null,
       "isReadme": false,
-      "examples": [],
+      "see": [],
+      "security": [],
       "kind": "unknown",
       "modulePath": "node_modules/@ankhorage/contracts/dist/db.d.ts",
       "sourceLocation": {
@@ -652,9 +706,11 @@
     },
     {
       "name": "DbRealtimeAdapter",
+      "title": null,
       "description": null,
       "isReadme": false,
-      "examples": [],
+      "see": [],
+      "security": [],
       "kind": "type",
       "modulePath": "node_modules/@ankhorage/contracts/dist/db.d.ts",
       "sourceLocation": {
@@ -685,9 +741,11 @@
     },
     {
       "name": "DbRecordSubscriptionInput",
+      "title": null,
       "description": null,
       "isReadme": false,
-      "examples": [],
+      "see": [],
+      "security": [],
       "kind": "type",
       "modulePath": "node_modules/@ankhorage/contracts/dist/db.d.ts",
       "sourceLocation": {
@@ -734,9 +792,11 @@
     },
     {
       "name": "DbSubscription",
+      "title": null,
       "description": null,
       "isReadme": false,
-      "examples": [],
+      "see": [],
+      "security": [],
       "kind": "type",
       "modulePath": "node_modules/@ankhorage/contracts/dist/db.d.ts",
       "sourceLocation": {
@@ -762,9 +822,11 @@
     },
     {
       "name": "normalizeRealtimeEvent",
+      "title": null,
       "description": null,
       "isReadme": false,
-      "examples": [],
+      "see": [],
+      "security": [],
       "kind": "function",
       "modulePath": "src/realtime.ts",
       "sourceLocation": {
@@ -811,9 +873,11 @@
     },
     {
       "name": "SupabaseDbAdapter",
+      "title": null,
       "description": null,
       "isReadme": false,
-      "examples": [],
+      "see": [],
+      "security": [],
       "kind": "unknown",
       "modulePath": "src/types.ts",
       "sourceLocation": {
@@ -831,9 +895,11 @@
     },
     {
       "name": "SupabaseDbAdapterOptions",
+      "title": null,
       "description": null,
       "isReadme": false,
-      "examples": [],
+      "see": [],
+      "security": [],
       "kind": "type",
       "modulePath": "src/types.ts",
       "sourceLocation": {
@@ -896,9 +962,11 @@
     },
     {
       "name": "SupabaseDbAdminAdapter",
+      "title": null,
       "description": null,
       "isReadme": false,
-      "examples": [],
+      "see": [],
+      "security": [],
       "kind": "unknown",
       "modulePath": "src/types.ts",
       "sourceLocation": {
@@ -916,9 +984,11 @@
     },
     {
       "name": "SupabaseDbAdminAdapterOptions",
+      "title": null,
       "description": null,
       "isReadme": false,
-      "examples": [],
+      "see": [],
+      "security": [],
       "kind": "type",
       "modulePath": "src/types.ts",
       "sourceLocation": {
@@ -974,9 +1044,11 @@
     },
     {
       "name": "SupabaseRealtimeClient",
+      "title": null,
       "description": null,
       "isReadme": false,
-      "examples": [],
+      "see": [],
+      "security": [],
       "kind": "type",
       "modulePath": "src/types.ts",
       "sourceLocation": {
@@ -1009,9 +1081,11 @@
     },
     {
       "name": "SupabaseRealtimePayload",
+      "title": null,
       "description": null,
       "isReadme": false,
-      "examples": [],
+      "see": [],
+      "security": [],
       "kind": "type",
       "modulePath": "src/types.ts",
       "sourceLocation": {
@@ -1083,6 +1157,8 @@
     {
       "name": "createSupabaseDbAdapter",
       "description": null,
+      "see": [],
+      "security": [],
       "sourceLocation": {
         "filePath": "src/adapter.ts",
         "line": 34,
@@ -1092,6 +1168,8 @@
     {
       "name": "createBaseAdapter",
       "description": null,
+      "see": [],
+      "security": [],
       "sourceLocation": {
         "filePath": "src/adapter.ts",
         "line": 47,
@@ -1101,6 +1179,8 @@
     {
       "name": "deleteRows",
       "description": null,
+      "see": [],
+      "security": [],
       "sourceLocation": {
         "filePath": "src/adapter.ts",
         "line": 72,
@@ -1110,6 +1190,8 @@
     {
       "name": "findRowById",
       "description": null,
+      "see": [],
+      "security": [],
       "sourceLocation": {
         "filePath": "src/adapter.ts",
         "line": 82,
@@ -1119,6 +1201,8 @@
     {
       "name": "insertRows",
       "description": null,
+      "see": [],
+      "security": [],
       "sourceLocation": {
         "filePath": "src/adapter.ts",
         "line": 105,
@@ -1128,6 +1212,8 @@
     {
       "name": "normalizeConfig",
       "description": null,
+      "see": [],
+      "security": [],
       "sourceLocation": {
         "filePath": "src/adapter.ts",
         "line": 116,
@@ -1137,6 +1223,8 @@
     {
       "name": "requestRows",
       "description": null,
+      "see": [],
+      "security": [],
       "sourceLocation": {
         "filePath": "src/adapter.ts",
         "line": 131,
@@ -1146,6 +1234,8 @@
     {
       "name": "selectRows",
       "description": null,
+      "see": [],
+      "security": [],
       "sourceLocation": {
         "filePath": "src/adapter.ts",
         "line": 163,
@@ -1155,6 +1245,8 @@
     {
       "name": "updateRows",
       "description": null,
+      "see": [],
+      "security": [],
       "sourceLocation": {
         "filePath": "src/adapter.ts",
         "line": 170,
@@ -1164,6 +1256,8 @@
     {
       "name": "validateRequiredFilters",
       "description": null,
+      "see": [],
+      "security": [],
       "sourceLocation": {
         "filePath": "src/adapter.ts",
         "line": 183,
@@ -1173,6 +1267,8 @@
     {
       "name": "createHeaders",
       "description": null,
+      "see": [],
+      "security": [],
       "sourceLocation": {
         "filePath": "src/adapter.ts",
         "line": 202,
@@ -1182,6 +1278,8 @@
     {
       "name": "readJsonBody",
       "description": null,
+      "see": [],
+      "security": [],
       "sourceLocation": {
         "filePath": "src/adapter.ts",
         "line": 219,
@@ -1191,6 +1289,8 @@
     {
       "name": "normalizeRecords",
       "description": null,
+      "see": [],
+      "security": [],
       "sourceLocation": {
         "filePath": "src/adapter.ts",
         "line": 229,
@@ -1200,6 +1300,8 @@
     {
       "name": "isRecord",
       "description": null,
+      "see": [],
+      "security": [],
       "sourceLocation": {
         "filePath": "src/adapter.ts",
         "line": 235,
@@ -1209,6 +1311,8 @@
     {
       "name": "createSupabaseDbAdminAdapter",
       "description": null,
+      "see": [],
+      "security": [],
       "sourceLocation": {
         "filePath": "src/admin.ts",
         "line": 20,
@@ -1218,6 +1322,8 @@
     {
       "name": "normalizeAdminConfig",
       "description": null,
+      "see": [],
+      "security": [],
       "sourceLocation": {
         "filePath": "src/admin.ts",
         "line": 61,
@@ -1227,6 +1333,8 @@
     {
       "name": "generateCreateCollectionSql",
       "description": null,
+      "see": [],
+      "security": [],
       "sourceLocation": {
         "filePath": "src/admin.ts",
         "line": 79,
@@ -1236,6 +1344,8 @@
     {
       "name": "generateDeleteCollectionSql",
       "description": null,
+      "see": [],
+      "security": [],
       "sourceLocation": {
         "filePath": "src/admin.ts",
         "line": 107,
@@ -1245,6 +1355,8 @@
     {
       "name": "executeSql",
       "description": null,
+      "see": [],
+      "security": [],
       "sourceLocation": {
         "filePath": "src/admin.ts",
         "line": 125,
@@ -1254,6 +1366,8 @@
     {
       "name": "formatField",
       "description": null,
+      "see": [],
+      "security": [],
       "sourceLocation": {
         "filePath": "src/admin.ts",
         "line": 156,
@@ -1263,6 +1377,8 @@
     {
       "name": "mapFieldType",
       "description": null,
+      "see": [],
+      "security": [],
       "sourceLocation": {
         "filePath": "src/admin.ts",
         "line": 166,
@@ -1272,6 +1388,8 @@
     {
       "name": "formatDefaultValue",
       "description": null,
+      "see": [],
+      "security": [],
       "sourceLocation": {
         "filePath": "src/admin.ts",
         "line": 183,
@@ -1281,6 +1399,8 @@
     {
       "name": "createAdminError",
       "description": null,
+      "see": [],
+      "security": [],
       "sourceLocation": {
         "filePath": "src/admin.ts",
         "line": 199,
@@ -1290,6 +1410,8 @@
     {
       "name": "createDbError",
       "description": null,
+      "see": [],
+      "security": [],
       "sourceLocation": {
         "filePath": "src/errors.ts",
         "line": 3,
@@ -1299,6 +1421,8 @@
     {
       "name": "mapNetworkError",
       "description": null,
+      "see": [],
+      "security": [],
       "sourceLocation": {
         "filePath": "src/errors.ts",
         "line": 7,
@@ -1308,6 +1432,8 @@
     {
       "name": "mapHttpError",
       "description": null,
+      "see": [],
+      "security": [],
       "sourceLocation": {
         "filePath": "src/errors.ts",
         "line": 11,
@@ -1317,6 +1443,8 @@
     {
       "name": "readProviderMessage",
       "description": null,
+      "see": [],
+      "security": [],
       "sourceLocation": {
         "filePath": "src/errors.ts",
         "line": 45,
@@ -1326,6 +1454,8 @@
     {
       "name": "isRecord",
       "description": null,
+      "see": [],
+      "security": [],
       "sourceLocation": {
         "filePath": "src/errors.ts",
         "line": 64,
@@ -1335,6 +1465,8 @@
     {
       "name": "buildSelectUrl",
       "description": null,
+      "see": [],
+      "security": [],
       "sourceLocation": {
         "filePath": "src/query.ts",
         "line": 5,
@@ -1344,6 +1476,8 @@
     {
       "name": "buildMutationUrl",
       "description": null,
+      "see": [],
+      "security": [],
       "sourceLocation": {
         "filePath": "src/query.ts",
         "line": 18,
@@ -1353,6 +1487,8 @@
     {
       "name": "applyFilters",
       "description": null,
+      "see": [],
+      "security": [],
       "sourceLocation": {
         "filePath": "src/query.ts",
         "line": 31,
@@ -1362,6 +1498,8 @@
     {
       "name": "applySort",
       "description": null,
+      "see": [],
+      "security": [],
       "sourceLocation": {
         "filePath": "src/query.ts",
         "line": 38,
@@ -1371,6 +1509,8 @@
     {
       "name": "applyPage",
       "description": null,
+      "see": [],
+      "security": [],
       "sourceLocation": {
         "filePath": "src/query.ts",
         "line": 53,
@@ -1380,6 +1520,8 @@
     {
       "name": "formatColumns",
       "description": null,
+      "see": [],
+      "security": [],
       "sourceLocation": {
         "filePath": "src/query.ts",
         "line": 63,
@@ -1389,6 +1531,8 @@
     {
       "name": "formatFilter",
       "description": null,
+      "see": [],
+      "security": [],
       "sourceLocation": {
         "filePath": "src/query.ts",
         "line": 71,
@@ -1398,6 +1542,8 @@
     {
       "name": "formatInValue",
       "description": null,
+      "see": [],
+      "security": [],
       "sourceLocation": {
         "filePath": "src/query.ts",
         "line": 96,
@@ -1407,6 +1553,8 @@
     {
       "name": "formatLikeValue",
       "description": null,
+      "see": [],
+      "security": [],
       "sourceLocation": {
         "filePath": "src/query.ts",
         "line": 104,
@@ -1416,6 +1564,8 @@
     {
       "name": "formatValue",
       "description": null,
+      "see": [],
+      "security": [],
       "sourceLocation": {
         "filePath": "src/query.ts",
         "line": 108,
@@ -1425,6 +1575,8 @@
     {
       "name": "createRealtimeApi",
       "description": null,
+      "see": [],
+      "security": [],
       "sourceLocation": {
         "filePath": "src/realtime.ts",
         "line": 20,
@@ -1434,6 +1586,8 @@
     {
       "name": "normalizeRealtimeEvent",
       "description": null,
+      "see": [],
+      "security": [],
       "sourceLocation": {
         "filePath": "src/realtime.ts",
         "line": 37,
@@ -1443,6 +1597,8 @@
     {
       "name": "createCollectionSubscription",
       "description": null,
+      "see": [],
+      "security": [],
       "sourceLocation": {
         "filePath": "src/realtime.ts",
         "line": 57,
@@ -1452,6 +1608,8 @@
     {
       "name": "createRecordSubscription",
       "description": null,
+      "see": [],
+      "security": [],
       "sourceLocation": {
         "filePath": "src/realtime.ts",
         "line": 67,
@@ -1461,6 +1619,8 @@
     {
       "name": "createSubscription",
       "description": null,
+      "see": [],
+      "security": [],
       "sourceLocation": {
         "filePath": "src/realtime.ts",
         "line": 86,
@@ -1470,6 +1630,8 @@
     {
       "name": "isRecord",
       "description": null,
+      "see": [],
+      "security": [],
       "sourceLocation": {
         "filePath": "src/realtime.ts",
         "line": 108,
@@ -1479,6 +1641,8 @@
     {
       "name": "normalizeKind",
       "description": null,
+      "see": [],
+      "security": [],
       "sourceLocation": {
         "filePath": "src/realtime.ts",
         "line": 112,
@@ -1488,6 +1652,8 @@
     {
       "name": "normalizeRecord",
       "description": null,
+      "see": [],
+      "security": [],
       "sourceLocation": {
         "filePath": "src/realtime.ts",
         "line": 125,
@@ -1497,6 +1663,8 @@
     {
       "name": "validateUrl",
       "description": null,
+      "see": [],
+      "security": [],
       "sourceLocation": {
         "filePath": "src/validation.ts",
         "line": 3,
@@ -1506,6 +1674,8 @@
     {
       "name": "validateKey",
       "description": null,
+      "see": [],
+      "security": [],
       "sourceLocation": {
         "filePath": "src/validation.ts",
         "line": 19,
@@ -1515,6 +1685,8 @@
     {
       "name": "validateIdentifier",
       "description": null,
+      "see": [],
+      "security": [],
       "sourceLocation": {
         "filePath": "src/validation.ts",
         "line": 29,
@@ -1524,6 +1696,8 @@
     {
       "name": "validateFilters",
       "description": null,
+      "see": [],
+      "security": [],
       "sourceLocation": {
         "filePath": "src/validation.ts",
         "line": 43,
@@ -1533,6 +1707,8 @@
     {
       "name": "quoteIdentifier",
       "description": null,
+      "see": [],
+      "security": [],
       "sourceLocation": {
         "filePath": "src/validation.ts",
         "line": 53,

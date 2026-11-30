@@ -1,9 +1,11 @@
 [
   {
     "name": "createSupabaseDbAdapter",
+    "title": null,
     "description": null,
     "isReadme": false,
-    "examples": [],
+    "see": [],
+    "security": [],
     "kind": "function",
     "modulePath": "src/adapter.ts",
     "sourceLocation": {
@@ -38,9 +40,11 @@
   },
   {
     "name": "createSupabaseDbAdminAdapter",
+    "title": null,
     "description": null,
     "isReadme": false,
-    "examples": [],
+    "see": [],
+    "security": [],
     "kind": "function",
     "modulePath": "src/admin.ts",
     "sourceLocation": {
@@ -75,9 +79,11 @@
   },
   {
     "name": "DbAdminAdapter",
+    "title": null,
     "description": null,
     "isReadme": false,
-    "examples": [],
+    "see": [],
+    "security": [],
     "kind": "type",
     "modulePath": "node_modules/@ankhorage/contracts/dist/db.d.ts",
     "sourceLocation": {
@@ -135,9 +141,11 @@
   },
   {
     "name": "DbAdminResult",
+    "title": null,
     "description": null,
     "isReadme": false,
-    "examples": [],
+    "see": [],
+    "security": [],
     "kind": "unknown",
     "modulePath": "node_modules/@ankhorage/contracts/dist/db.d.ts",
     "sourceLocation": {
@@ -155,9 +163,11 @@
   },
   {
     "name": "DbAdminSqlExecutionResult",
+    "title": null,
     "description": null,
     "isReadme": false,
-    "examples": [],
+    "see": [],
+    "security": [],
     "kind": "unknown",
     "modulePath": "src/types.ts",
     "sourceLocation": {
@@ -175,9 +185,11 @@
   },
   {
     "name": "DbChangeEvent",
+    "title": null,
     "description": null,
     "isReadme": false,
-    "examples": [],
+    "see": [],
+    "security": [],
     "kind": "type",
     "modulePath": "node_modules/@ankhorage/contracts/dist/db.d.ts",
     "sourceLocation": {
@@ -240,9 +252,11 @@
   },
   {
     "name": "DbChangeKind",
+    "title": null,
     "description": null,
     "isReadme": false,
-    "examples": [],
+    "see": [],
+    "security": [],
     "kind": "unknown",
     "modulePath": "node_modules/@ankhorage/contracts/dist/db.d.ts",
     "sourceLocation": {
@@ -260,9 +274,11 @@
   },
   {
     "name": "DbChangeListener",
+    "title": null,
     "description": null,
     "isReadme": false,
-    "examples": [],
+    "see": [],
+    "security": [],
     "kind": "unknown",
     "modulePath": "node_modules/@ankhorage/contracts/dist/db.d.ts",
     "sourceLocation": {
@@ -280,9 +296,11 @@
   },
   {
     "name": "DbCollectionDefinition",
+    "title": null,
     "description": null,
     "isReadme": false,
-    "examples": [],
+    "see": [],
+    "security": [],
     "kind": "type",
     "modulePath": "node_modules/@ankhorage/contracts/dist/db.d.ts",
     "sourceLocation": {
@@ -331,9 +349,11 @@
   },
   {
     "name": "DbCollectionReference",
+    "title": null,
     "description": null,
     "isReadme": false,
-    "examples": [],
+    "see": [],
+    "security": [],
     "kind": "type",
     "modulePath": "node_modules/@ankhorage/contracts/dist/db.d.ts",
     "sourceLocation": {
@@ -366,9 +386,11 @@
   },
   {
     "name": "DbCollectionSubscriptionInput",
+    "title": null,
     "description": null,
     "isReadme": false,
-    "examples": [],
+    "see": [],
+    "security": [],
     "kind": "unknown",
     "modulePath": "node_modules/@ankhorage/contracts/dist/db.d.ts",
     "sourceLocation": {
@@ -386,9 +408,11 @@
   },
   {
     "name": "DbFieldDefinition",
+    "title": null,
     "description": null,
     "isReadme": false,
-    "examples": [],
+    "see": [],
+    "security": [],
     "kind": "type",
     "modulePath": "node_modules/@ankhorage/contracts/dist/db.d.ts",
     "sourceLocation": {
@@ -444,9 +468,11 @@
   },
   {
     "name": "DbFieldType",
+    "title": null,
     "description": null,
     "isReadme": false,
-    "examples": [],
+    "see": [],
+    "security": [],
     "kind": "unknown",
     "modulePath": "node_modules/@ankhorage/contracts/dist/db.d.ts",
     "sourceLocation": {
@@ -464,9 +490,11 @@
   },
   {
     "name": "DbRealtimeAdapter",
+    "title": null,
     "description": null,
     "isReadme": false,
-    "examples": [],
+    "see": [],
+    "security": [],
     "kind": "type",
     "modulePath": "node_modules/@ankhorage/contracts/dist/db.d.ts",
     "sourceLocation": {
@@ -497,9 +525,11 @@
   },
   {
     "name": "DbRecordSubscriptionInput",
+    "title": null,
     "description": null,
     "isReadme": false,
-    "examples": [],
+    "see": [],
+    "security": [],
     "kind": "type",
     "modulePath": "node_modules/@ankhorage/contracts/dist/db.d.ts",
     "sourceLocation": {
@@ -546,9 +576,11 @@
   },
   {
     "name": "DbSubscription",
+    "title": null,
     "description": null,
     "isReadme": false,
-    "examples": [],
+    "see": [],
+    "security": [],
     "kind": "type",
     "modulePath": "node_modules/@ankhorage/contracts/dist/db.d.ts",
     "sourceLocation": {
@@ -574,9 +606,11 @@
   },
   {
     "name": "normalizeRealtimeEvent",
+    "title": null,
     "description": null,
     "isReadme": false,
-    "examples": [],
+    "see": [],
+    "security": [],
     "kind": "function",
     "modulePath": "src/realtime.ts",
     "sourceLocation": {
@@ -623,9 +657,11 @@
   },
   {
     "name": "SupabaseDbAdapter",
+    "title": null,
     "description": null,
     "isReadme": false,
-    "examples": [],
+    "see": [],
+    "security": [],
     "kind": "unknown",
     "modulePath": "src/types.ts",
     "sourceLocation": {
@@ -643,9 +679,11 @@
   },
   {
     "name": "SupabaseDbAdapterOptions",
+    "title": null,
     "description": null,
     "isReadme": false,
-    "examples": [],
+    "see": [],
+    "security": [],
     "kind": "type",
     "modulePath": "src/types.ts",
     "sourceLocation": {
@@ -708,9 +746,11 @@
   },
   {
     "name": "SupabaseDbAdminAdapter",
+    "title": null,
     "description": null,
     "isReadme": false,
-    "examples": [],
+    "see": [],
+    "security": [],
     "kind": "unknown",
     "modulePath": "src/types.ts",
     "sourceLocation": {
@@ -728,9 +768,11 @@
   },
   {
     "name": "SupabaseDbAdminAdapterOptions",
+    "title": null,
     "description": null,
     "isReadme": false,
-    "examples": [],
+    "see": [],
+    "security": [],
     "kind": "type",
     "modulePath": "src/types.ts",
     "sourceLocation": {
@@ -786,9 +828,11 @@
   },
   {
     "name": "SupabaseRealtimeClient",
+    "title": null,
     "description": null,
     "isReadme": false,
-    "examples": [],
+    "see": [],
+    "security": [],
     "kind": "type",
     "modulePath": "src/types.ts",
     "sourceLocation": {
@@ -821,9 +865,11 @@
   },
   {
     "name": "SupabaseRealtimePayload",
+    "title": null,
     "description": null,
     "isReadme": false,
-    "examples": [],
+    "see": [],
+    "security": [],
     "kind": "type",
     "modulePath": "src/types.ts",
     "sourceLocation": {
