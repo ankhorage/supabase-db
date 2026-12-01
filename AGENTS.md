@@ -4,7 +4,7 @@
 
 ## Repository
 
-Package: `@ankhorage/supabase-db`
+Package: `@ankhorage/db-supabase`
 
 Title: Ankhorage Supabase Database Adapter
 
